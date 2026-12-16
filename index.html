@@ -2,7 +2,7 @@
 <html lang="ja">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>wordalarm2.52</title>
+<title>wordalarm2.54</title>
 <style>
   * { box-sizing:border-box }
   :root { color-scheme:light; --ink:#30203f; --soft:#543e64; --line:#bea8d3; --accent:#482764; font-family:system-ui,sans-serif }
@@ -328,6 +328,11 @@
     border:1px solid #154b91 !important;
     color:#10345b !important;
   }
+  #timeScreen .alarm-caution {background:#fff19a;color:#a11313;border:2px solid #bd3019;border-radius:12px;padding:10px 12px;margin:0 0 12px;line-height:1.5;text-align:left;font-size:1rem;font-weight:700;overflow-wrap:anywhere}
+  .alarm-caution strong,.alarm-caution span {display:block}
+  .alarm-caution strong {font-size:1.08rem;font-weight:850;margin-bottom:4px}
+  .alarm-caution strong::before {content:"⚠︎ ";font-size:1.12em}
+  .alarm-caution span+span {margin-top:4px;font-size:.92rem}
 </style>
 <main>
   <div id="homeScreen" class="home" aria-label="爆音目覚まし" data-l10n-aria-label="爆音目覚まし">
@@ -404,7 +409,7 @@
       <p><strong>Special Thanks</strong> — ricchan, emirin, himecoro</p>
     </section>
     <p class="credit">🍇budoutou senpai presents🍇</p>
-    <p class="app-version">ver2.52</p>
+    <p class="app-version">ver2.54</p>
   </div>
   <div id="soundScreen" hidden>
     <div class="screen-head"><button id="backSound" type="button" data-l10n="戻る">戻る</button><h1 id="soundTitle" data-l10n="音楽設定">音楽設定</h1></div>
@@ -457,6 +462,7 @@
   </div>
   <div id="timeScreen" hidden>
     <div class="screen-head"><button id="backTime" type="button" data-l10n="戻る">戻る</button><h1 data-l10n="目覚まし時間設定">目覚まし時間設定</h1></div>
+    <aside class="alarm-caution" role="note"><strong data-l10n="目覚ましを使うときのお願い">目覚ましを使うときのお願い</strong><span data-l10n="他のアプリを終了し、この時計を画面に表示したままにしてください。">他のアプリを終了し、この時計を画面に表示したままにしてください。</span><span data-l10n="アラームが遅れたり、鳴らなかったりすることがあります。">アラームが遅れたり、鳴らなかったりすることがあります。</span></aside>
     <p class="local-time-notice" data-l10n="セット・アラームは現地時間です">セット・アラームは現地時間です</p>
     <p data-l10n="日本国内でご使用の場合は目的地を日本にしてお使い下さい。">日本国内でご使用の場合は目的地を日本にしてお使い下さい。</p>
     <section class="settings" aria-label="日時と予約" data-l10n-aria-label="日時と予約">
@@ -553,6 +559,7 @@
       </section>
       <section>
         <h2 data-l10n="5. 鳴るまでの画面">5. 鳴るまでの画面</h2>
+<p data-l10n="他のアプリを終了してから、音楽設定の「5秒後に目覚ましテスト」で音量を確認してください。表紙のONと「次に鳴る日時」も確認し、スマホをロックせずにお使いください。">他のアプリを終了してから、音楽設定の「5秒後に目覚ましテスト」で音量を確認してください。表紙のONと「次に鳴る日時」も確認し、スマホをロックせずにお使いください。</p><p data-l10n="他のアプリを使っている間にブラウザの動作が一時停止すると、時計に戻ったときに遅れて鳴ることがあります。予約時刻から１分を超えて再開した場合、その回のアラームは鳴りません。">他のアプリを使っている間にブラウザの動作が一時停止すると、時計に戻ったときに遅れて鳴ることがあります。予約時刻から１分を超えて再開した場合、その回のアラームは鳴りません。</p>
         <p data-l10n="ページを開き直したら、画面を一度タップして、目覚ましのページを表示したままにします。ホーム、設定、取扱説明書のどの画面でも使えます。">ページを開き直したら、画面を一度タップして、目覚ましのページを表示したままにします。ホーム、設定、取扱説明書のどの画面でも使えます。</p>
         <p data-l10n="このスマホの画面をロックしたり、別のアプリやページを開いたり、この目覚ましの画面を閉じたりすると、音が鳴らないことがあります。">このスマホの画面をロックしたり、別のアプリやページを開いたり、この目覚ましの画面を閉じたりすると、音が鳴らないことがあります。</p>
 <p data-l10n="大切な予定にはスマホ標準のアラームも併用してください。短時間のテストに成功しても長時間の動作は保証できません。">大切な予定にはスマホ標準のアラームも併用してください。短時間のテストに成功しても長時間の動作は保証できません。</p>
@@ -661,6 +668,11 @@
   const $ = id => document.getElementById(id);
   // Each Japanese source string maps to English, Korean and German in that order.
   const messages = {
+    "他のアプリを終了してから、音楽設定の「5秒後に目覚ましテスト」で音量を確認してください。表紙のONと「次に鳴る日時」も確認し、スマホをロックせずにお使いください。": ["Close other apps and check the volume with the five-second test in sound settings. Check ON on the home screen and the next alarm time. Leave the phone unlocked.", "다른 앱을 종료한 후 음악 설정의 5초 테스트로 음량을 확인하세요. 홈 화면의 ON과 다음 알람 일시도 확인하고 휴대폰을 잠그지 마세요.", "Andere Apps schließen und die Lautstärke mit dem 5-Sekunden-Test in den Toneinstellungen prüfen. ON auf der Startseite und den nächsten Wecktermin prüfen. Das Handy nicht sperren."],
+    "他のアプリを使っている間にブラウザの動作が一時停止すると、時計に戻ったときに遅れて鳴ることがあります。予約時刻から１分を超えて再開した場合、その回のアラームは鳴りません。": ["If the browser pauses while you use another app, the alarm may ring late when you return. If it resumes more than one minute after the scheduled time, that occurrence is skipped.", "다른 앱을 사용하는 동안 브라우저가 일시 중지되면 시계로 돌아올 때 늦게 울릴 수 있습니다. 예약 시각에서 1분이 넘은 뒤 다시 시작되면 해당 회차는 울리지 않습니다.", "Hält der Browser während der Nutzung einer anderen App an, kann der Wecker bei der Rückkehr verspätet klingeln. Läuft der Browser erst mehr als eine Minute nach dem Termin weiter, entfällt dieser Alarm."],
+    "アラームが遅れたり、鳴らなかったりすることがあります。": ["Otherwise the alarm may sound late or not at all.", "알람이 늦게 울리거나 울리지 않을 수 있습니다.", "Sonst kann der Wecker verspätet oder gar nicht klingeln."],
+    "他のアプリを終了し、この時計を画面に表示したままにしてください。": ["Close other apps and keep this clock on screen.", "다른 앱을 종료하고 이 시계를 화면에 계속 띄워 두세요.", "Andere Apps schließen und diese Uhr auf dem Bildschirm lassen."],
+    "目覚ましを使うときのお願い": ["Before using the alarm", "알람 사용 시 주의 사항", "Wichtig für den Wecker"],
     "有効": ["Enabled","활성","Aktiv"],
     "無効": ["Disabled","비활성","Inaktiv"],
     "スヌーズ": ["Snooze", "다시 알림", "Schlummern"],
@@ -867,8 +879,6 @@
     "メモを保存しました。": ["Memo saved.", "메모를 저장했습니다.", "Notiz gespeichert."],
     "予約は最大10件です。": ["You can save up to 10 alarms.", "알람은 최대 10건까지 저장할 수 있습니다.", "Sie können bis zu zehn Wecktermine speichern."],
     "今より後の日時を選んでください。": ["Choose a date and time in the future.", "현재보다 늦은 날짜와 시각을 선택하세요.", "Wählen Sie ein Datum und eine Uhrzeit in der Zukunft."],
-    "予約を保存しました。{0}の予約日時 {1}": ["Alarm saved for {1} local time in {0}.", "알람을 저장했습니다. {0} 현지 시각 {1}", "Wecktermin gespeichert für {1} Ortszeit in {0}."],
-    "{0}。鳴らすには表紙で「ON」を押してください。": ["{0} To enable the alarm, press ON on the home screen.", "{0}. 알람을 울리려면 홈 화면에서 ‘ON’을 누르세요.", "{0} Zum Einschalten drücken Sie auf der Startseite „ON“."],
     "試聴を停止しました。": ["Preview stopped.", "미리 듣기를 멈췄습니다.", "Anhören beendet."],
     "試聴中です。": ["Preview playing.", "미리 듣는 중입니다.", "Vorschau läuft."],
     "再生できませんでした。": ["Could not play the sound.", "재생할 수 없습니다.", "Wiedergabe fehlgeschlagen."],
@@ -2024,9 +2034,7 @@
       resetNewMemo();
       repeatDaily.value = 'once';
       setSwitch($('sn'),false);
-      const confirmation = tr("予約を保存しました。{0}の予約日時 {1}", countryName(destination()), civilLabel(alarmCivil(when)));
-      $('feedback').textContent = state.enabled ? confirmation
-        : tr("{0}。鳴らすには表紙で「ON」を押してください。", confirmation);
+      $('feedback').textContent = '';
     }
     renderAlarms();
     keepScreenOn();
