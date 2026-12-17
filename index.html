@@ -2,7 +2,7 @@
 <html lang="ja">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>wordalarm2.55</title>
+<title>wordalarm2.56</title>
 <style>
   * { box-sizing:border-box }
   :root { color-scheme:light; --ink:#30203f; --soft:#543e64; --line:#bea8d3; --accent:#482764; font-family:system-ui,sans-serif }
@@ -418,7 +418,7 @@
       <p><strong>Special Thanks</strong> — ricchan, emirin, himecoro</p>
     </section>
     <p class="credit">🍇budoutou senpai presents🍇</p>
-    <p class="app-version">ver2.55</p>
+    <p class="app-version">ver2.56</p>
   </div>
   <div id="soundScreen" hidden>
     <div class="screen-head"><button id="backSound" type="button" data-l10n="戻る">戻る</button><h1 id="soundTitle" data-l10n="音楽設定">音楽設定</h1></div>
@@ -444,6 +444,7 @@
         <div class="youtube-actions">
           <label for="youtubeUrl" data-l10n="選んだ動画の共有リンク">選んだ動画の共有リンク</label>
           <input type="url" id="youtubeUrl" placeholder="ここにリンクを貼り付ける" data-l10n-placeholder="ここにリンクを貼り付ける">
+<p data-l10n="「動画を登録」を押すと、全予約共通のYouTube設定がオンになり、音が約３秒間流れます。">「動画を登録」を押すと、全予約共通のYouTube設定がオンになり、音が約３秒間流れます。</p>
           <div class="actions">
             <button id="pasteYoutube" type="button" data-l10n="リンクを貼り付け">リンクを貼り付け</button>
             <button id="registerYoutube" type="button" class="primary" data-l10n="動画を登録">動画を登録</button>
@@ -456,7 +457,7 @@
           <strong data-l10n="設定時刻にYouTubeを鳴らす">設定時刻にYouTubeを鳴らす</strong>
         </label>
         <p class="note" id="youtubeAlarmHelp" data-l10n="YouTubeを選ぶと、設定時刻に画面下の動画を再生します。動画が再生されるまでは内蔵ブザーが鳴ります。下の目覚ましテストで確認できます。">YouTubeを選ぶと、設定時刻に画面下の動画を再生します。動画が再生されるまでは内蔵ブザーが鳴ります。下の目覚ましテストで確認できます。</p>
-<section id="prepBox"><strong  data-l10n="YouTubeの再生準備（試験機能）">YouTubeの再生準備（試験機能）</strong><ol><li  data-l10n="音の番号を選び、動画を登録して「設定時刻にYouTubeを鳴らす」にチェックします。">音の番号を選び、動画を登録して「設定時刻にYouTubeを鳴らす」にチェックします。</li><li  data-l10n="「再生を準備」を押し、動画の▶を押して音を確認します。３秒後に自動で一時停止し、準備完了と表示されます。">「再生を準備」を押し、動画の▶を押して音を確認します。３秒後に自動で一時停止し、準備完了と表示されます。</li><li  data-l10n="５秒後のテストで、画面に触れずに動画の音が出るか確認します。">５秒後のテストで、画面に触れずに動画の音が出るか確認します。</li><li  data-l10n="時間設定の「アラーム音」で同じ番号を選び、セットして表紙をONにします。">時間設定の「アラーム音」で同じ番号を選び、セットして表紙をONにします。</li></ol><p class="note" data-l10n="準備できるのは最後の１本です。画面をロックせず、時計を表示したままにしてください。再読み込み後は再度準備してください。自動再生できない場合は内蔵ブザーで知らせます。">準備できるのは最後の１本です。画面をロックせず、時計を表示したままにしてください。再読み込み後は再度準備してください。自動再生できない場合は内蔵ブザーで知らせます。</p><button type="button" id="prepareYT" class="primary" data-l10n="再生を準備">再生を準備</button><output id="prepStatus" role="status"></output></section>
+<section id="prepBox"><strong  data-l10n="YouTubeの再生準備（試験機能）">YouTubeの再生準備（試験機能）</strong><ol><li data-l10n="「動画を登録」を押すと、全予約共通のYouTube設定がオンになり、音が約３秒間流れます。">「動画を登録」を押すと、全予約共通のYouTube設定がオンになり、音が約３秒間流れます。</li><li data-l10n="自動で始まらないときだけ動画の▶を押します。再読み込み後は「再生を準備」を押してください。">自動で始まらないときだけ動画の▶を押します。再読み込み後は「再生を準備」を押してください。</li><li data-l10n="「準備完了」が出たら５秒テストで音を確認します。">「準備完了」が出たら５秒テストで音を確認します。</li><li  data-l10n="時間設定の「アラーム音」で同じ番号を選び、セットして表紙をONにします。">時間設定の「アラーム音」で同じ番号を選び、セットして表紙をONにします。</li></ol><p class="note" data-l10n="準備できるのは最後の１本です。画面をロックせず、時計を表示したままにしてください。再読み込み後は再度準備してください。自動再生できない場合は内蔵ブザーで知らせます。">準備できるのは最後の１本です。画面をロックせず、時計を表示したままにしてください。再読み込み後は再度準備してください。自動再生できない場合は内蔵ブザーで知らせます。</p><button type="button" id="prepareYT" class="primary" data-l10n="再生を準備">再生を準備</button><output id="prepStatus" role="status"></output></section>
       </div>
       <label for="testStopMode" data-l10n="テスト音の止め方">テスト音の止め方</label>
         <select id="testStopMode">
@@ -467,6 +468,7 @@
         <button id="preview" type="button" aria-pressed="false" data-l10n="試聴する">試聴する</button>
         <button id="testAlarm" type="button" disabled data-l10n="5秒後に目覚ましテスト">5秒後に目覚ましテスト</button>
       </div>
+<p data-l10n="テストは５秒後に始まります。自動停止しないので、玉の操作で止めてください。本番は１分で自動停止します。">テストは５秒後に始まります。自動停止しないので、玉の操作で止めてください。本番は１分で自動停止します。</p>
       <output id="previewStatus" aria-live="polite" data-l10n="試聴待ち">試聴待ち</output>
     </section>
   </div>
@@ -554,7 +556,7 @@
           <li data-l10n="GitHub Pagesの公開ページを開き、音楽設定で登録場所を選びます。">GitHub Pagesの公開ページを開き、音楽設定で登録場所を選びます。</li>
           <li data-l10n="「YouTubeを開いて動画を選ぶ」を押し、動画の「共有」から「リンクをコピー」します。">「YouTubeを開いて動画を選ぶ」を押し、動画の「共有」から「リンクをコピー」します。</li>
           <li data-l10n="目覚ましに戻り、「リンクを貼り付け」「動画を登録」の順に押します。動画のタイトルを取得できた場合は、登録名に表示します。">目覚ましに戻り、「リンクを貼り付け」「動画を登録」の順に押します。動画のタイトルを取得できた場合は、登録名に表示します。</li>
-<li  data-l10n="音の番号を選び、動画を登録して「設定時刻にYouTubeを鳴らす」にチェックします。">音の番号を選び、動画を登録して「設定時刻にYouTubeを鳴らす」にチェックします。</li><li  data-l10n="「再生を準備」を押し、動画の▶を押して音を確認します。３秒後に自動で一時停止し、準備完了と表示されます。">「再生を準備」を押し、動画の▶を押して音を確認します。３秒後に自動で一時停止し、準備完了と表示されます。</li><li  data-l10n="５秒後のテストで、画面に触れずに動画の音が出るか確認します。">５秒後のテストで、画面に触れずに動画の音が出るか確認します。</li>
+<li data-l10n="「動画を登録」を押すと、全予約共通のYouTube設定がオンになり、音が約３秒間流れます。">「動画を登録」を押すと、全予約共通のYouTube設定がオンになり、音が約３秒間流れます。</li><li data-l10n="自動で始まらないときだけ動画の▶を押します。再読み込み後は「再生を準備」を押してください。">自動で始まらないときだけ動画の▶を押します。再読み込み後は「再生を準備」を押してください。</li><li data-l10n="「準備完了」が出たら５秒テストで音を確認します。">「準備完了」が出たら５秒テストで音を確認します。</li>
         </ol>
         <p data-l10n="貼り付けボタンが使えないときは、リンクの入力欄を長押しします。">貼り付けボタンが使えないときは、リンクの入力欄を長押しします。</p>
         <p data-l10n="動画は目覚ましを止めるまで繰り返します。YouTubeには通信が必要です。動画が再生されるまでは内蔵ブザーが鳴ります。画面下の動画の再生ボタンを押してください。アプリ内で再生できない動画もあります。">動画は目覚ましを止めるまで繰り返します。YouTubeには通信が必要です。動画が再生されるまでは内蔵ブザーが鳴ります。画面下の動画の再生ボタンを押してください。アプリ内で再生できない動画もあります。</p>
@@ -563,6 +565,7 @@
       <section>
         <h2 data-l10n="4. 音を止める">4. 音を止める</h2>
         <p data-l10n="回る玉を合計3周追うと音が止まります。指を離しても進みは残ります。音は1分で自動停止し、メモは「時刻表示」を押すまで残ります。">回る玉を合計3周追うと音が止まります。指を離しても進みは残ります。音は1分で自動停止し、メモは「時刻表示」を押すまで残ります。</p>
+<p data-l10n="テストは５秒後に始まります。自動停止しないので、玉の操作で止めてください。本番は１分で自動停止します。">テストは５秒後に始まります。自動停止しないので、玉の操作で止めてください。本番は１分で自動停止します。</p>
         <p data-l10n="簡単停止では、止まったまま光る玉を一度押します。次の予約が来ると切り替わり、同じ時刻なら最後に登録した予約が優先です。">簡単停止では、止まったまま光る玉を一度押します。次の予約が来ると切り替わり、同じ時刻なら最後に登録した予約が優先です。</p>
 <p data-l10n="スヌーズは初期設定でOFFです。ONにすると、１分間鳴って自動停止した５分後に再び鳴ります（最大３回）。手動停止で終了します。待機中は時間設定から解除できます。別の本番予約が優先され、待機中のスヌーズは終了します。">スヌーズは初期設定でOFFです。ONにすると、１分間鳴って自動停止した５分後に再び鳴ります（最大３回）。手動停止で終了します。待機中は時間設定から解除できます。別の本番予約が優先され、待機中のスヌーズは終了します。</p>
         <p data-l10n="予定時刻から1分を超えた予約は鳴りません。本番の予約とテストが重なる場合は、本番を優先します。">予定時刻から1分を超えた予約は鳴りません。本番の予約とテストが重なる場合は、本番を優先します。</p>
@@ -664,7 +667,7 @@
     </div>
   </div>
   <div id="alarmVideoPanel" hidden>
-<p class="prepOnly" data-l10n="動画の▶を押し、音を出したまま３秒お待ちください。">動画の▶を押し、音を出したまま３秒お待ちください。</p><div class="video-player" id="prepVideo" hidden></div>
+<p class="prepOnly" data-l10n="音が出てから３秒で一時停止します。始まらない場合は動画の▶を押してください。">音が出てから３秒で一時停止します。始まらない場合は動画の▶を押してください。</p><div class="video-player" id="prepVideo" hidden></div>
     <div class="video-player" id="alarmVideo"></div>
     <p id="alarmVideoStatus" role="status"></p>
 <button type="button" class="prepOnly" id="cancelPrep" data-l10n="準備を中止">準備を中止</button>
@@ -680,6 +683,7 @@
   const $ = id => document.getElementById(id);
   // Each Japanese source string maps to English, Korean and German in that order.
   const messages = {
+"「動画を登録」を押すと、全予約共通のYouTube設定がオンになり、音が約３秒間流れます。":["Registering a video enables YouTube for all alarms and tries to play sound for 3 seconds.", "동영상을 등록하면 모든 알람의 YouTube 설정이 켜지고 약 3초간 소리가 납니다.", "Die Registrierung aktiviert YouTube für alle Wecker und versucht, 3 Sekunden Ton abzuspielen."],"「準備完了」が出たら５秒テストで音を確認します。":["When Ready appears, check the sound with the 5-second test.", "준비 완료가 표시되면 5초 테스트로 소리를 확인하세요.", "Bei Bereit den Ton mit dem 5-Sekunden-Test prüfen."],"自動で始まらないときだけ動画の▶を押します。再読み込み後は「再生を準備」を押してください。":["Tap ▶ only if playback does not start. After reloading, tap Prepare playback.", "자동 재생되지 않을 때만 ▶를 누르세요. 새로고침 후 재생 준비를 누르세요.", "Nur bei ausbleibender Wiedergabe ▶ drücken. Nach dem Neuladen Wiedergabe vorbereiten antippen."],"音が出てから３秒で一時停止します。始まらない場合は動画の▶を押してください。":["Playback pauses after 3 seconds. Tap ▶ if it does not start.", "재생 후 3초 뒤 일시 정지합니다. 시작되지 않으면 ▶를 누르세요.", "Nach 3 Sekunden pausiert das Video. Falls es nicht startet, ▶ drücken."],"テストは５秒後に始まります。自動停止しないので、玉の操作で止めてください。本番は１分で自動停止します。":["The test starts after 5 seconds. Stop it manually with the ball. Scheduled alarms stop after 1 minute.", "테스트는 5초 후 시작합니다. 공을 조작해 직접 멈추세요. 예약 알람은 1분 후 자동 정지합니다.", "Der Test startet nach 5 Sekunden. Mit der Kugel manuell stoppen. Geplante Alarme enden nach 1 Minute."],
 "YouTubeの再生準備（試験機能）":["Prepare YouTube playback (experimental)", "YouTube 재생 준비(시험 기능)", "YouTube vorbereiten (Testfunktion)"],"音の番号を選び、動画を登録して「設定時刻にYouTubeを鳴らす」にチェックします。":["Choose a sound slot, register the video and enable YouTube at alarm time.", "소리 번호를 선택하고 동영상을 등록한 뒤 알람 시간에 YouTube 재생을 켜세요.", "Tonplatz wählen, Video speichern und YouTube zur Weckzeit aktivieren."],"「再生を準備」を押し、動画の▶を押して音を確認します。３秒後に自動で一時停止し、準備完了と表示されます。":["Tap Prepare playback, then ▶ in the video. Check the sound. After 3 seconds it pauses and shows Ready.", "재생 준비를 누른 후 동영상의 ▶를 눌러 소리를 확인하세요. 3초 후 자동으로 일시 정지되고 준비 완료가 표시됩니다.", "Wiedergabe vorbereiten und dann ▶ im Video antippen. Ton prüfen. Nach 3 Sekunden pausiert das Video und Bereit erscheint."],"５秒後のテストで、画面に触れずに動画の音が出るか確認します。":["Run the 5-second test. Check that the video plays with sound without touching the screen.", "5초 테스트에서 화면을 누르지 않아도 동영상 소리가 나는지 확인하세요.", "Beim 5-Sekunden-Test prüfen, ob der Videoton ohne Berührung startet."],"時間設定の「アラーム音」で同じ番号を選び、セットして表紙をONにします。":["Select the same alarm sound number in time settings, save and switch ON on the home screen.", "시간 설정에서 같은 알람음 번호를 선택하고 저장한 뒤 첫 화면에서 ON을 누르세요.", "In den Zeiteinstellungen dieselbe Tonnummer wählen, speichern und auf der Startseite ON drücken."],"準備できるのは最後の１本です。画面をロックせず、時計を表示したままにしてください。再読み込み後は再度準備してください。自動再生できない場合は内蔵ブザーで知らせます。":["Only the last video is prepared. Keep the clock visible and unlocked. Prepare again after reloading. The buzzer sounds if autoplay fails.", "마지막 한 편만 준비됩니다. 화면을 잠그지 말고 시계를 계속 표시하세요. 새로고침 후 다시 준비하세요. 자동 재생 실패 시 부저가 울립니다.", "Nur das zuletzt vorbereitete Video bleibt bereit. Uhr sichtbar und Bildschirm entsperrt lassen. Nach dem Neuladen erneut vorbereiten. Bei blockierter Wiedergabe ertönt der Summer."],"再生を準備":["Prepare playback", "재생 준비", "Wiedergabe vorbereiten"],"動画の▶を押し、音を出したまま３秒お待ちください。":["Tap ▶ and let the sound play for 3 seconds.", "▶를 누르고 소리를 켠 채 3초 기다리세요.", "▶ antippen und 3 Sekunden mit Ton abspielen lassen."],"準備を中止":["Cancel preparation", "준비 취소", "Vorbereitung abbrechen"],"準備完了（{0}番）":["Ready (slot {0})", "준비 완료({0}번)", "Bereit (Platz {0})"],"未準備":["Not prepared", "준비 전", "Nicht vorbereitet"],"消音を解除して再生してください。":["Unmute and play the video.", "음소거를 해제하고 재생하세요.", "Ton einschalten und Video abspielen."],"３秒後に一時停止します。":["Pausing in 3 seconds.", "3초 후 일시 정지합니다.", "Pause in 3 Sekunden."],
     "他のアプリを終了してから、音楽設定の「5秒後に目覚ましテスト」で音量を確認してください。表紙のONと「次に鳴る日時」も確認し、スマホをロックせずにお使いください。": ["Close other apps and check the volume with the five-second test in sound settings. Check ON on the home screen and the next alarm time. Leave the phone unlocked.", "다른 앱을 종료한 후 음악 설정의 5초 테스트로 음량을 확인하세요. 홈 화면의 ON과 다음 알람 일시도 확인하고 휴대폰을 잠그지 마세요.", "Andere Apps schließen und die Lautstärke mit dem 5-Sekunden-Test in den Toneinstellungen prüfen. ON auf der Startseite und den nächsten Wecktermin prüfen. Das Handy nicht sperren."],
     "他のアプリを使っている間にブラウザの動作が一時停止すると、時計に戻ったときに遅れて鳴ることがあります。予約時刻から１分を超えて再開した場合、その回のアラームは鳴りません。": ["If the browser pauses while you use another app, the alarm may ring late when you return. If it resumes more than one minute after the scheduled time, that occurrence is skipped.", "다른 앱을 사용하는 동안 브라우저가 일시 중지되면 시계로 돌아올 때 늦게 울릴 수 있습니다. 예약 시각에서 1분이 넘은 뒤 다시 시작되면 해당 회차는 울리지 않습니다.", "Hält der Browser während der Nutzung einer anderen App an, kann der Wecker bei der Rückkehr verspätet klingeln. Läuft der Browser erst mehr als eine Minute nach dem Termin weiter, entfällt dieser Alarm."],
@@ -1576,7 +1580,8 @@
     $('prepStatus').textContent=tr("未準備");
   }
   $('cancelPrep').onclick=discardPrep;
-  $('prepareYT').onclick=()=>{
+  $('prepareYT').onclick=()=>beginPreparation();
+  function beginPreparation(readTitle){
     const id=youtubeAlarmId();
     if(!id || currentAlarm || testAt!==null || $('ring').open)return;
     clearPreview();clearVideo('youtubePreview');discardPrep();
@@ -1585,7 +1590,7 @@
     $('alarmVideoPanel').hidden=$('prepVideo').hidden=false;
     $('ring').showModal();
     $('ring').scrollTop=0;
-    mountVideo('prepVideo',id,false,msg=>$('alarmVideoStatus').textContent=msg);
+    mountVideo('prepVideo',id,true,msg=>$('alarmVideoStatus').textContent=msg,readTitle);
   };
   function prepState({target:p,data:s}){
     const x=prep;
@@ -1714,6 +1719,13 @@
       entry.player = new YT.Player(iframe,{events:{
         onReady:event => {
           if (!active()) return;
+          if(container==='prepVideo'){
+            extractTitle(event.target);
+            if(readTitle)for(const delay of [500,1500,3000])setTimeout(()=>extractTitle(event.target),delay);
+            report(tr('音が出てから３秒で一時停止します。始まらない場合は動画の▶を押してください。'));
+            if(canAutoplay(event.target) && prep?.phase==='waiting' && !prep.timer)event.target.playVideo();
+            return;
+          }
           if (autoplay) {
             report(tr("自動再生されない場合は、動画の再生ボタンを押してください。"));
             event.target.setVolume(100);
@@ -1728,7 +1740,7 @@
         },
         onStateChange:event => {
           if (!active()) return;
-          if(container==='prepVideo'){prepState(event);return;}
+          if(container==='prepVideo'){extractTitle(event.target);prepState(event);return;}
           extractTitle(event.target);
           if (autoplay && event.data === 1) {
             report('');
@@ -1994,7 +2006,7 @@
     };
     playing.start();
     source = playing;
-    if (currentAlarm) playing.stop(audio.currentTime+Math.max(0,currentAlarm.expiresAt-Date.now())/1000);
+    if (currentAlarm && !currentAlarm.test) playing.stop(audio.currentTime+Math.max(0,currentAlarm.expiresAt-Date.now())/1000);
   }
   function updatePreviewButton() {
     $('preview').setAttribute('aria-pressed',String(!!previewSession));
@@ -2177,7 +2189,7 @@
     $('timeSoundNotice').hidden = true;
     $('testAlarm').disabled = loadingRingtone || testAt !== null;
     $('ringtoneFile').disabled = loadingRingtone;
-    $('registerYoutube').disabled = loadingRingtone;
+    $('registerYoutube').disabled = loadingRingtone || testAt!==null;
     $('youtubeAlarmEnabled').checked = state.youtubeAlarmEnabled;
     renderTracks();
     if (!previewSession) previewStatus.textContent = hasSound() ? tr("試聴待ち") : tr("内蔵ブザーを使います。");
@@ -2252,7 +2264,7 @@
     finally { loadingRingtone = false; renderPower(); }
   };
   $('registerYoutube').onclick = () => {
-    if (loadingRingtone || currentAlarm) return;
+    if (loadingRingtone || currentAlarm || testAt!==null) return;
     const input = $('youtubeUrl');
     const id = youtubeId(input.value);
     if (!id) {
@@ -2267,6 +2279,7 @@
     pendingFile = null;
     $('ringtoneFile').value = '';
     const track = {name:`YouTube（${id}）`,videoId:id};
+    state.youtubeAlarmEnabled=true;
     state.tracks[slot] = track;
     const saved = save();
     if (saved) input.value = '';
@@ -2275,14 +2288,14 @@
     $('ringtoneStatus').textContent = '';
     const registered = saved ? tr("登録しました。") : tr("ページを閉じるまで使えます。保存はできませんでした。");
     $('youtubeStatus').textContent = registered;
-    mountVideo('youtubePreview',id,false,message => {
-      $('youtubeStatus').textContent = `${registered} ${message}`;
-    },title => {
+    beginPreparation(title => {
+
+
       if (state.tracks[slot] !== track) return;
       track.name = title;
       save();
       renderTracks();
-      $('youtubeStatus').textContent = saved ? tr("登録しました。再生ボタンで試聴できます。") : $('youtubeStatus').textContent;
+
     });
   };
   $('pasteYoutube').onclick = async () => {
@@ -2522,12 +2535,12 @@
     if (!$('photoScreen').hidden) showScreen('guideScreen','guidePhoto'+(privateSlot+1));
     if (currentAlarm) stopAlarm();
     const quickStop = alarm.test ? alarm.stopMode === 'tap' : alarm.reservations?.[0]?.stopMode === 'tap';
-    currentAlarm = {...alarm,quickStop,expiresAt:Date.now()+maxAlarmMs};
+    currentAlarm = {...alarm,quickStop,expiresAt:alarm.test?null:Date.now()+maxAlarmMs};
     ringBall.disabled = !quickStop;
     ringBall.classList.toggle('quick-stop',quickStop);
     ringBall.setAttribute('aria-hidden',String(!quickStop));
     $('ringCounters').hidden = quickStop;
-    alarmTimeout = setTimeout(()=>stopAlarm(true),maxAlarmMs);
+    if(!alarm.test) alarmTimeout = setTimeout(()=>stopAlarm(true),maxAlarmMs);
     currentAlarm.soundSlot=alarm.reservations?.[0]?.slot??state.track;
     currentAlarmVideo=state.youtubeAlarmEnabled?videoAt(currentAlarm.soundSlot):'';
     renderAlarmClock(new Date());
@@ -2560,7 +2573,7 @@
     }
     renderClocks(now);
     if (!$("travelScreen").hidden && !$("tripPanel").hidden) refreshCityTimes(now);
-    if (currentAlarm && +now >= currentAlarm.expiresAt) stopAlarm(true);
+    if (currentAlarm && !currentAlarm.test && +now >= currentAlarm.expiresAt) stopAlarm(true);
     reconcileAlarms(now);
     const due = state.enabled ? state.alarms.filter(alarm => alarmsCanRing(alarm) && alarm.when <= +now) : [];
     const latest = due.at(-1);
